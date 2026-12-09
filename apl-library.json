@@ -1,20 +1,20 @@
 {
-  "name": "hikvision_nvr_downloader",
-  "package": "hikvision-nvr-downloader",
-  "version": "1.0.0",
-  "title": "مكتبة hikvision_nvr_downloader — مكتبة hikvision_nvr_downloader للغة APL للغة APL",
-  "description": "مكتبة hikvision_nvr_downloader للغة APL. كلمات عربية للغة APL تلف حزمة hikvision_nvr_downloader.",
-  "entry": "hikvision_nvr_downloader_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hikvision-nvr-downloader"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hikvision_nvr_downloader"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hikvision_nvr_downloader"
+ "name": "hikvision_nvr_downloader",
+ "package": "hikvision-nvr-downloader",
+ "version": "1.0.0",
+ "title": "مكتبة hikvision_nvr_downloader للغة APL",
+ "description": "مكتبة hikvision_nvr_downloader للغة APL. كلمات عربية للغة APL تلف حزمة hikvision_nvr_downloader.",
+ "entry": "hikvision_nvr_downloader_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hikvision-nvr-downloader"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hikvision_nvr_downloader"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hikvision_nvr_downloader"
 }
